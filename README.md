@@ -1,4 +1,4 @@
-# SG QUANTUM OS v2.1
+# SG QUANTUM OS v2.0
 Run Anywhere. Think Everywhere. Protect Always.
 
 SG QUANTUM OS is a next-generation hybrid-intelligent operating system
@@ -66,7 +66,7 @@ See: `/docs/INSTALL.md`
 
 ## 📁 Repository Layout
 
-SG-QUANTUM-OS-v2.1/
+SG-QUANTUM-OS-v2.0/
 │
 ├── LICENSE
 ├── README.md
